@@ -21,7 +21,7 @@ VS-Code não funciona
 
 # 3. Instalar o Gerenciador de Pacotes e Git
 
-* Procure o "x64 Native Tools Command Prompt for VS 2019" no menu iniciar, e inicie como administrador (clicar com Ctrl+Shift+C)
+* Procure o "x64 Native Tools Command Prompt for VS 2019" no menu iniciar, e inicie como administrador (clicar com Ctrl+Shift+C). Certifique-se em todos os passos que você está usando o terminal x64, e não o x86
 * Execute o comando, aceitando todas as caixas de diálogo:
 `@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"`
 * Abra novamente o terminal do VS-2019 como administrador, e execute os comandos para instalar e atualizar o git:
