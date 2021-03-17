@@ -32,7 +32,7 @@ git --version
 
 # 4. Instalar o ROS
 
-## 4.1 ROS1
+## 4.1 ROS1 - Noetic
 
 * Novamente no terminal do VS-2019 como administrador, execute esses comandos:
     * OBS: se parecer que travou em alguma porcentagem durante o download, tente apertar "Enter" (por algum motivo funciona?)
@@ -43,7 +43,7 @@ choco source add -n=ros-win -s="https://aka.ms/ros/public" --priority=1
 choco upgrade ros-noetic-desktop_full -y --execution-timeout=0
 ```
 
-## 4.2 ROS2
+## 4.2 ROS2 - Foxy
 
 * No terminal do VS-2019 como administrador, execute:
 ```
