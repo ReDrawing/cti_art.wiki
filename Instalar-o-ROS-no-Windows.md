@@ -84,7 +84,7 @@ choco upgrade ros-foxy-desktop -y --execution-timeout=0 --pre
 },
 ```
 
-* Altere o "xxxxx" em `"guid": {xxxxx}"` para o resultado do comando `uuidgen`, executado em um terminal do VS-2019. Execute duas vezes, e os resultados diferentes para cada distro
+* Altere o "xxxxx" em `"guid": {xxxxx}"` para o resultado do comando `uuidgen`, **executado em um terminal do VS-2019**. Execute duas vezes, e use um resultado diferente para cada distro
 
 # 6. (Opcional) Extensão ROS do VS-Code
 
