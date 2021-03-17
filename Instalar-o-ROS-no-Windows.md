@@ -8,6 +8,7 @@ Ele irá instalar o ROS1 Noetic e ROS2 Foxy
 
 * Windows 10 64-bit
 * Powershell
+* [Git](https://git-scm.com/download/win)
 * [Windows Terminal](https://www.microsoft.com/pt-br/p/windows-terminal/9n0dx20hk701)
 * 10 GB para cada distribuição
 
