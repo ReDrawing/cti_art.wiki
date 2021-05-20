@@ -55,7 +55,8 @@ choco upgrade ros-foxy-desktop -y --execution-timeout=0 --pre
 
 # 5. Configurando o terminal
 
-* Abra o Windows Terminal como administrador, na barra de cima, abra o menu suspenso ao lado do símbolo "+", e selecione "Configurações" (vai abrir o VS-Community)
+* Abra o Windows Terminal como administrador, na barra de cima, abra o menu suspenso ao lado do símbolo "+", e selecione "Configurações" (irá abrir um arquivo de texto JSON)
+    * Caso ele abra um menu gráfico de configurações no lugar do arquivo de texto, dessa até o fim do menu no canto esquerdo e selecione "Abrir o arquivo JSON"
 * Encontre o bloco `"profiles":{ ... "list": [`, e adicione cada um dos blocos para cada distribuição:
 
 * Noetic:
